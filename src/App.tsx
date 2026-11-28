@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AuthProvider, useAuth } from './context/AuthContext.tsx';
 import { apiFetch } from './lib/api.ts';
 import { Campaign, Squad, UnlockedAchievement } from './types/game.ts';
@@ -112,6 +113,8 @@ function GameShell() {
     setActiveTab('play');
   };
 
+  const analyticsPath = activeTab === 'home' ? '/' : `/${activeTab}`;
+
   return (
     <div className="min-h-screen bg-[#070B14] text-[#F1F5F9] flex flex-col">
       <Navbar
@@ -181,6 +184,7 @@ function GameShell() {
 
         {activeTab === 'credits' && <CreditsView />}
       </main>
+      <Analytics route={analyticsPath} path={analyticsPath} />
     </div>
   );
 }
