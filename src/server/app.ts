@@ -528,6 +528,15 @@ const DEFAULT_CREDITS_PAYLOAD = {
       linkLabel: 'Link do meu Twitter',
       linkUrl: 'https://x.com/THIAGO_THIX',
     },
+    {
+      id: 'credit-1795959870453-whxf',
+      role: 'Ajude-nos',
+      name: 'Pix',
+      description:
+        'Se quiser ajudar o site e o desenvolvedor contribua nessa chave: thixaalencar@gmail.com',
+      linkLabel: '',
+      linkUrl: '',
+    },
   ] satisfies CreditEntry[],
   footerNote: '',
 };
